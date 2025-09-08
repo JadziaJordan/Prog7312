@@ -1,0 +1,16 @@
+C:\Users\lab_services_student\Desktop\EB Lecture\DoublyLinkedList\DoublyLinkedList\bin\Debug\net9.0-windows\DoublyLinkedList.exe
+C:\Users\lab_services_student\Desktop\EB Lecture\DoublyLinkedList\DoublyLinkedList\bin\Debug\net9.0-windows\DoublyLinkedList.deps.json
+C:\Users\lab_services_student\Desktop\EB Lecture\DoublyLinkedList\DoublyLinkedList\bin\Debug\net9.0-windows\DoublyLinkedList.runtimeconfig.json
+C:\Users\lab_services_student\Desktop\EB Lecture\DoublyLinkedList\DoublyLinkedList\bin\Debug\net9.0-windows\DoublyLinkedList.dll
+C:\Users\lab_services_student\Desktop\EB Lecture\DoublyLinkedList\DoublyLinkedList\bin\Debug\net9.0-windows\DoublyLinkedList.pdb
+C:\Users\lab_services_student\Desktop\EB Lecture\DoublyLinkedList\DoublyLinkedList\obj\Debug\net9.0-windows\DoublyLinkedList.Form1.resources
+C:\Users\lab_services_student\Desktop\EB Lecture\DoublyLinkedList\DoublyLinkedList\obj\Debug\net9.0-windows\DoublyLinkedList.csproj.GenerateResource.cache
+C:\Users\lab_services_student\Desktop\EB Lecture\DoublyLinkedList\DoublyLinkedList\obj\Debug\net9.0-windows\DoublyLinkedList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab_services_student\Desktop\EB Lecture\DoublyLinkedList\DoublyLinkedList\obj\Debug\net9.0-windows\DoublyLinkedList.AssemblyInfoInputs.cache
+C:\Users\lab_services_student\Desktop\EB Lecture\DoublyLinkedList\DoublyLinkedList\obj\Debug\net9.0-windows\DoublyLinkedList.AssemblyInfo.cs
+C:\Users\lab_services_student\Desktop\EB Lecture\DoublyLinkedList\DoublyLinkedList\obj\Debug\net9.0-windows\DoublyLinkedList.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\Desktop\EB Lecture\DoublyLinkedList\DoublyLinkedList\obj\Debug\net9.0-windows\DoublyLinkedList.dll
+C:\Users\lab_services_student\Desktop\EB Lecture\DoublyLinkedList\DoublyLinkedList\obj\Debug\net9.0-windows\refint\DoublyLinkedList.dll
+C:\Users\lab_services_student\Desktop\EB Lecture\DoublyLinkedList\DoublyLinkedList\obj\Debug\net9.0-windows\DoublyLinkedList.pdb
+C:\Users\lab_services_student\Desktop\EB Lecture\DoublyLinkedList\DoublyLinkedList\obj\Debug\net9.0-windows\DoublyLinkedList.genruntimeconfig.cache
+C:\Users\lab_services_student\Desktop\EB Lecture\DoublyLinkedList\DoublyLinkedList\obj\Debug\net9.0-windows\ref\DoublyLinkedList.dll
